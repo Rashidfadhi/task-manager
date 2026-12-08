@@ -4,7 +4,8 @@ A clean, responsive task management application built with **HTML, CSS and Vanil
 
 Organize daily tasks, track your progress, and manage completed and pending work through a simple interface.
 
-\<!-- Add a real application screenshot here -->
+<img width="1296" height="931" alt="Screenshot 2026-12-08 121851" src="https://github.com/user-attachments/assets/38ccf884-cacb-471b-8527-bb3f737dee70" />
+ 
 
 
 
