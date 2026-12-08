@@ -1,0 +1,186 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7fb;
+    color: #20202a;
+}
+
+.container {
+    width: min(700px, 92%);
+    margin: 50px auto;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+}
+
+.quote-box {
+    padding: 20px;
+    background: white;
+    border: 1px solid #e7e5ee;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+#quoteText {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+#quoteAuthor {
+    color: #777;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.stat {
+    background: white;
+    border: 1px solid #e7e5ee;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.stat span,
+.stat strong {
+    display: block;
+}
+
+.stat span {
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.stat strong {
+    font-size: 25px;
+}
+
+#taskForm {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    cursor: pointer;
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 14px;
+    background: #28243d;
+    color: white;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin: 22px 0;
+}
+
+.filters button {
+    background: #eae8f1;
+    color: #333;
+}
+
+.filters button.active {
+    background: #6b55bd;
+    color: white;
+}
+
+#taskList {
+    padding: 0;
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px;
+    background: white;
+    border: 1px solid #e7e5ee;
+    border-radius: 9px;
+    margin-bottom: 10px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.task-actions button {
+    font-size: 12px;
+    padding: 8px;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+}
+
+#errorMessage {
+    color: #d33;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 500px) {
+    .container {
+        margin: 25px auto;
+    }
+
+    .stats {
+        gap: 6px;
+    }
+
+    .stat {
+        padding: 12px;
+    }
+
+    .task-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #taskForm {
+        flex-direction: column;
+    }
+
+    #taskForm button {
+        padding: 13px;
+    }
+}
