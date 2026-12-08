@@ -1,52 +1,57 @@
 # Task Manager
 
-A clean, responsive task management application built with **HTML, CSS and Vanilla JavaScript**.
+A clean, responsive task management application built with **HTML5, CSS3, and Vanilla JavaScript**.
 
-Organize daily tasks, track your progress, and manage completed and pending work through a simple interface.
+Task Manager helps users organize daily activities, manage tasks, track productivity, and monitor completed and pending work through a simple and intuitive interface.
 
-<img width="1296" height="931" alt="Screenshot 2026-12-08 121851" src="https://github.com/user-attachments/assets/38ccf884-cacb-471b-8527-bb3f737dee70" />
- 
+![Task Manager Screenshot](https://github.com/user-attachments/assets/38ccf884-cacb-471b-8527-bb3f737dee70)
 
+## ✨ Features
 
+- **Task Management** — Create, edit, and delete tasks.
+- **Task Status** — Mark tasks as completed or pending.
+- **Task Filtering** — Filter tasks by completion status.
+- **Progress Tracking** — View task statistics and monitor progress.
+- **Local Data Persistence** — Save tasks using browser `localStorage`.
+- **Daily Motivation** — Display motivational quotes using the DummyJSON API.
+- **Responsive Design** — Adapted for desktop and mobile screens.
 
-## Features
+## 🛠️ Tech Stack
 
-- Create and manage tasks
-- Edit and delete existing tasks
-- Mark tasks as completed or pending
-- Filter tasks by status
-- View task statistics
-- Persist tasks using browser localStorage
-- Display a daily motivational quote using the DummyJSON API
-- Responsive interface for desktop and mobile
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive layout |
+| JavaScript ES6+ | Application logic and functionality |
+| Browser DOM API | Dynamic UI interactions |
+| localStorage | Client-side data persistence |
+| Fetch API | External API integration |
 
-## Tech Stack
+## 🏗️ Architecture
 
-| Technology      | Purpose                       |
-| --------------- | ----------------------------- |
-| HTML5           | Application structure         |
-| CSS3            | Styling and responsive layout |
-| JavaScript ES6+ | Application logic             |
-| Browser DOM API | UI interactions               |
-| localStorage    | Client-side persistence       |
-| Fetch API       | External quote integration    |
-
-## Architecture
-
-The application follows a modular frontend architecture.
+The application uses a modular frontend architecture that separates application initialization, UI rendering, task management, and external API integration.
 
 ```mermaid
 flowchart TD
-    A[index.html] --> B[main.js]
-    B --> C[ui.js]
-    B --> D[taskService.js]
-    B --> E[quoteService.js]
-    D --> F[localStorage]
-    E --> G[DummyJSON API]
-    C --> H[Browser DOM]
+    A["index.html"] --> B["main.js"]
+    B --> C["ui.js"]
+    B --> D["taskService.js"]
+    B --> E["quoteService.js"]
+    C --> F["Browser DOM"]
+    D --> G[("localStorage")]
+    E --> H["DummyJSON Quotes API"]
 ```
 
-### Project Structure
+### Module Responsibilities
+
+| Module | Responsibility |
+|---|---|
+| `main.js` | Initializes the application and handles events |
+| `ui.js` | Renders tasks and updates the interface |
+| `taskService.js` | Handles task operations and localStorage |
+| `quoteService.js` | Fetches daily motivational quotes |
+
+## 📁 Project Structure
 
 ```text
 task-manager/
@@ -69,7 +74,7 @@ task-manager/
 └── .gitignore
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -79,46 +84,65 @@ task-manager/
 
 ### Installation
 
-```bash
-git clone https://github.com/Rashidfadhi/task-manager.git
+1. Clone the repository:
 
-cd task-manager
-```
+   ```bash
+   git clone https://github.com/Rashidfadhi/task-manager.git
+   ```
 
-Open the project in Visual Studio Code and launch `index.html` using Live Server.
+2. Navigate to the project directory:
 
-## How It Works
+   ```bash
+   cd task-manager
+   ```
 
-1. Add a task through the input field.
-2. Mark tasks as completed when finished.
-3. Edit or delete tasks when needed.
-4. Filter tasks by completion status.
-5. Track your progress using the statistics.
-6. Refresh the page without losing saved tasks.
+3. Open the project in Visual Studio Code.
 
-## External API
+4. Launch `index.html` using the Live Server extension.
 
-Daily motivational quotes are retrieved from:
+The application will open in your browser.
 
-[DummyJSON Quotes API](https://dummyjson.com/quotes/random)
+## ⚙️ How It Works
 
-## Future Improvements
+1. Enter a task using the task input field.
+2. Add the task to your task list.
+3. Mark tasks as completed when finished.
+4. Edit or delete tasks whenever necessary.
+5. Filter tasks based on their completion status.
+6. Monitor your progress through task statistics.
+7. Refresh the browser while retaining saved tasks through localStorage.
+
+## 🌐 External API Integration
+
+The application uses the **DummyJSON Quotes API** to retrieve motivational quotes.
+
+API endpoint:
+
+[https://dummyjson.com/quotes/random](https://dummyjson.com/quotes/random)
+
+The Fetch API is used to request and display quote data.
+
+## 🔮 Future Improvements
+
+Potential improvements planned for future versions:
 
 - [ ] Task priority levels
 - [ ] Due dates and reminders
 - [ ] Dark mode
-- [ ] Search tasks
+- [ ] Task search functionality
 - [ ] Improved accessibility
-- [ ] Automated JavaScript tests
+- [ ] Automated JavaScript testing
 
-## Author
+## 👨‍💻 Author
 
 **Rashid Fadhi**
 
 BSc Computer Science | Aspiring Software Engineer
 
-[GitHub](https://github.com/Rashidfadhi)
+- GitHub: [@Rashidfadhi](https://github.com/Rashidfadhi)
 
 ---
 
-If you find this project useful, consider giving it a star!
+If you find this project useful, consider giving it a ⭐ on GitHub!
+
+**Built with HTML, CSS, and JavaScript.**
